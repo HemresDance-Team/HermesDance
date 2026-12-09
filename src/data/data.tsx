@@ -6,11 +6,26 @@ import main4 from "../../content/main4.jpg";
 
 /* Видео для Медиа */
 import video1 from "../../content/media/media_page_video/Squirrel.mp4";
-import video2 from "../../content/media/media_page_video/pigs.mp4";
+import video2 from "../../content/media/media_page_video/Girls_promo.mp4";
+import video3 from "../../content/media/media_page_video/Hip-hop.mp4";
+import video4 from "../../content/media/media_page_video/example1.mp4";
+import video5 from "../../content/media/media_page_video/example2.mp4";
+import video6 from "../../content/media/media_page_video/example3.mp4";
+import video7 from "../../content/media/media_page_video/Anenano.mp4";
 
 /* Медиаданные учителей */
 import teacher1 from "../../content/media/teacher_media/teacher1.jpg";
-import teacher13 from "../../content/media/teacher_media/teacher13.png";
+import teacher2 from "../../content/media/teacher_media/photo/Rodionova_Anastasiya_main.jpg";
+import teacher3 from "../../content/media/teacher_media/photo/Makarova_Angelika_main.jpg";
+import teacher6 from "../../content/media/teacher_media/photo/Manshilina_Carolina_main.JPG";
+import teacher11 from "../../content/media/teacher_media/photo/Markin_Roman_main.JPG";
+import teacher12 from "../../content/media/teacher_media/photo/Chibiryaev_Egor_main.jpg";
+import teacher13 from "../../content/media/teacher_media/photo/Fedulova_Taya_main.jpg";
+import teacher15 from "../../content/media/teacher_media/photo/Volkova_Valeriya_main.jpg";
+
+import teacher1_video from "../../content/media/teacher_media/video/Grebneva_Elizaveta_video.mp4";
+import teacher2_video from "../../content/media/teacher_media/video/Rodionova_Anastasiya_video.mp4";
+import teacher12_video from "../../content/media/teacher_media/video/Chibiryaev_Egor_video.mp4";
 
 /* Данные созданных интерфейсов */
 import type { IMedia, ITeacher, IDirection } from "../model/model";
@@ -25,12 +40,12 @@ export const main_data: IMain[] = [
 
 export const media_data: IMedia[] = [
   { id: 1, video: video1, text: "Jazz-Funk" },
-  { id: 2, video: video2, text: "pigs" },
-  { id: 3, video: video3, text: "Hip-hop" },
-  { id: 4, video: "Hi", text: "something" },
-  { id: 5, video: "Hi", text: "something" },
-  { id: 6, video: "Hi", text: "something" },
-  { id: 7, video: "Hi", text: "something" },
+  { id: 2, video: video2, text: "Promo" },
+  { id: 3, video: video3, text: "Hermes Hip-hop" },
+  { id: 4, video: video4, text: "something" },
+  { id: 5, video: video5, text: "something" },
+  { id: 6, video: video6, text: "something" },
+  { id: 7, video: video7, text: "something" },
   { id: 8, video: "Hi", text: "something" },
 ];
 
@@ -38,9 +53,9 @@ export const teacher_data: ITeacher[] = [
   {
     id: 1,
     name: "Гребнева Елизавета",
-    direction: "hip-hop",
+    direction: "dance-mix",
     photo: teacher1,
-    video: "/videos/teachers/teacher-1.mp4",
+    video: teacher1_video,
     price: "1500 ₽",
     schedule: "Пн, Ср — 18:00",
     bio: "Преподаватель hip-hop с опытом более 5 лет. Помогает развивать чувство ритма, пластику и уверенность в танце.",
@@ -48,9 +63,9 @@ export const teacher_data: ITeacher[] = [
   {
     id: 2,
     name: "Родионова Анастасия",
-    direction: "hip-hop",
-    photo: "/images/teachers/teacher-2.jpg",
-    video: "",
+    direction: "dance-mix",
+    photo: teacher2,
+    video: teacher2_video,
     price: "1500 ₽",
     schedule: "Вт, Чт — 19:00",
     bio: "Преподаватель hip-hop для начинающих и продолжающих. На занятиях уделяет внимание технике и музыкальности.",
@@ -58,8 +73,8 @@ export const teacher_data: ITeacher[] = [
   {
     id: 3,
     name: "Макарова Анжелика",
-    direction: "jazz-funk",
-    photo: "/images/teachers/teacher-3.jpg",
+    direction: "dance-mix",
+    photo: teacher3,
     video: "/videos/teachers/teacher-3.mp4",
     price: "1700 ₽",
     schedule: "Пн, Пт — 19:30",
@@ -88,8 +103,8 @@ export const teacher_data: ITeacher[] = [
   {
     id: 6,
     name: "Маншилина Каролина",
-    direction: "dance-mix",
-    photo: "",
+    direction: "ladies",
+    photo: teacher6,
     video: "/videos/teachers/teacher-6.mp4",
     price: "1500 ₽",
     schedule: "Пн, Чт — 17:30",
@@ -98,7 +113,7 @@ export const teacher_data: ITeacher[] = [
   {
     id: 7,
     name: "Галкина Юлия",
-    direction: "breaking",
+    direction: "hip-hop",
     photo: "/images/teachers/teacher-7.jpg",
     video: "/videos/teachers/teacher-7.mp4",
     price: "1600 ₽",
@@ -108,7 +123,7 @@ export const teacher_data: ITeacher[] = [
   {
     id: 8,
     name: "Николаева Анна",
-    direction: "breaking",
+    direction: "hip-hop",
     photo: "/images/teachers/teacher-8.jpg",
     video: "/videos/teachers/teacher-8.mp4",
     price: "1600 ₽",
@@ -118,7 +133,7 @@ export const teacher_data: ITeacher[] = [
   {
     id: 9,
     name: "Урлапова Екатерина",
-    direction: "breaking",
+    direction: "contemporary",
     photo: "/images/teachers/teacher-9.jpg",
     video: "/videos/teachers/teacher-9.mp4",
     price: "1600 ₽",
@@ -128,7 +143,7 @@ export const teacher_data: ITeacher[] = [
   {
     id: 10,
     name: "Алексеев Максим",
-    direction: "k-pop",
+    direction: "breaking",
     photo: "/images/teachers/teacher-10.jpg",
     video: "/videos/teachers/teacher-10.mp4",
     price: "1500 ₽",
@@ -138,8 +153,8 @@ export const teacher_data: ITeacher[] = [
   {
     id: 11,
     name: "Маркин Роман",
-    direction: "k-pop",
-    photo: "/images/teachers/teacher-11.jpg",
+    direction: "hip-hop",
+    photo: teacher11,
     video: "/videos/teachers/teacher-11.mp4",
     price: "1500 ₽",
     schedule: "Ср, Пт — 19:00",
@@ -148,9 +163,9 @@ export const teacher_data: ITeacher[] = [
   {
     id: 12,
     name: "Чибиряев Егор",
-    direction: "k-pop",
-    photo: "/images/teachers/teacher-12.jpg",
-    video: "/videos/teachers/teacher-12.mp4",
+    direction: "hip-hop",
+    photo: teacher12,
+    video: teacher12_video,
     price: "1500 ₽",
     schedule: "Пн, Сб — 15:00",
     bio: "Преподаватель K-pop. Помогает ученикам быстро запоминать хореографии и работать над выразительностью.",
@@ -158,8 +173,8 @@ export const teacher_data: ITeacher[] = [
   {
     id: 13,
     name: "Федулова Таисия",
-    direction: "contemporary",
-    photo: "/images/teachers/teacher-13.jpg",
+    direction: "jazz-funk",
+    photo: teacher13,
     video: "/videos/teachers/teacher-13.mp4",
     price: "1700 ₽",
     schedule: "Вт, Чт — 20:00",
@@ -167,8 +182,8 @@ export const teacher_data: ITeacher[] = [
   },
   {
     id: 14,
-    name: "Завьялова Дарья",
-    direction: "contemporary",
+    name: "Бажитова Владислава",
+    direction: "hip-hop",
     photo: "/images/teachers/teacher-14.jpg",
     video: "/videos/teachers/teacher-14.mp4",
     price: "1700 ₽",
@@ -178,8 +193,18 @@ export const teacher_data: ITeacher[] = [
   {
     id: 15,
     name: "Волкова Валерия",
-    direction: "ladies",
-    photo: "/images/teachers/teacher-15.jpg",
+    direction: "jazz-funk",
+    photo: teacher15,
+    video: "/videos/teachers/teacher-15.mp4",
+    price: "1600 ₽",
+    schedule: "Пт, Сб — 18:00",
+    bio: "Преподаватель направления ladies. Работа над пластикой, женственностью, уверенностью и сценической подачей.",
+  },
+  {
+    id: 16,
+    name: "Жданенко Мария",
+    direction: "k-pop",
+    photo: "",
     video: "/videos/teachers/teacher-15.mp4",
     price: "1600 ₽",
     schedule: "Пт, Сб — 18:00",

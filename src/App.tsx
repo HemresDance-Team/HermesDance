@@ -8,7 +8,7 @@ import Fillial from "./Fillial";
 import Footer from "./Footer";
 import Teacher from "./Teacher";
 import Media from "./Media";
-import Feedback from "./Feedback"
+import Feedback from "./Feedback";
 
 import "./style.css";
 import wlogo from "../content/whitelogo.svg";
@@ -35,7 +35,7 @@ function App() {
             <img src={wlogo} />
             <a href="/">О нас</a>
             <a href="/">Направления</a>
-            <a href="/">Расписание</a>
+            <Link to="/Schedule">Расписание</Link>
             <Link to="Teacher">Педагоги</Link>
             <a href="/">Цены</a>
             <a href="/">Филиалы</a>
